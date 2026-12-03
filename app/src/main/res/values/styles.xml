@@ -1,0 +1,27 @@
+<resources>
+    <style name="PrimeButton" parent="@android:style/Widget.Material.Button">
+        <item name="android:backgroundTint">#20364A</item>
+        <item name="android:textColor">#EFF6FF</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#2DD4BF</item>
+        <item name="android:colorControlActivated">#2DD4BF</item>
+        <item name="android:colorControlHighlight">#5538D7C8</item>
+        <item name="android:colorButtonNormal">#20364A</item>
+        <item name="android:buttonStyle">@style/PrimeButton</item>
+        <item name="android:textColorPrimary">#EFF6FF</item>
+        <item name="android:textColorSecondary">#97A9BE</item>
+        <item name="android:windowBackground">#070C14</item>
+        <item name="android:statusBarColor">#070C14</item>
+        <item name="android:navigationBarColor">#070C14</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

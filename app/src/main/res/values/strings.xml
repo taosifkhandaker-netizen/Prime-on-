@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Prime ON</string>
+    <string name="foreground_accessibility_service_name">Prime ON foreground detector</string>
+    <string name="foreground_accessibility_description">Identifies the application window with input focus for more accurate app-usage timing. It records only the application package name and timestamps; it does not read or store screen text.</string>
+</resources>
